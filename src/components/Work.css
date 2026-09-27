@@ -65,24 +65,94 @@
   margin-bottom: 0.7rem;
 }
 
-.work-card__desc {
+.work-card__psr {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1.1rem;
+}
+
+.psr-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.psr-label {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--signal-soft);
+  letter-spacing: 0.04em;
+  font-weight: 500;
+}
+
+.psr-text {
   font-size: var(--step--1);
-  margin-bottom: 1rem;
-}
-
-.work-card__built {
-  font-size: 0.85rem;
-  color: var(--text-faint);
-  margin-bottom: 1.6rem;
-}
-
-.work-card__built span {
   color: var(--text-dim);
+  line-height: 1.48;
 }
 
-.work-card__cta {
+.work-card__hire-wrap {
+  margin: 0.3rem 0 0.8rem;
+}
+
+.work-card__hire-link {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-body);
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: var(--signal-soft);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color 0.2s var(--ease), transform 0.2s var(--ease);
+}
+
+.work-card__hire-link:hover {
+  color: #fff;
+  transform: translateX(2px);
+}
+
+.work-card__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 0.5rem;
+  margin-bottom: 1.4rem;
+}
+
+.work-card__tag {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-dim);
+  background: var(--surface-high);
+  border: 1px solid var(--edge);
+  border-radius: var(--radius-sm);
+  padding: 0.22rem 0.6rem;
+  white-space: nowrap;
+}
+
+.work-card__actions {
   margin-top: auto;
-  align-self: flex-start;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  padding-top: 0.5rem;
+}
+
+.work-card__action-btn {
+  padding: 0.6rem 1.1rem;
+  font-size: 0.82rem;
+}
+
+.work-card__action-badge {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-faint);
+  border: 1px dashed var(--edge-strong);
+  border-radius: var(--radius-sm);
+  padding: 0.55rem 0.9rem;
 }
 
 .work__dots {

@@ -40,6 +40,9 @@ export default function About() {
             <a href="https://www.linkedin.com/in/jeevanandhr/" target="_blank" rel="noreferrer">
               LinkedIn ↗
             </a>
+            <a href="https://medium.com/@jeevamatrix" target="_blank" rel="noreferrer">
+              Medium ↗
+            </a>
           </div>
         </div>
       </div>

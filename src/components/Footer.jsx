@@ -18,6 +18,9 @@ const columns = [
     links: [
       { label: "GitHub", href: contactInfo.github },
       { label: "LinkedIn", href: contactInfo.linkedin },
+      { label: "Medium", href: contactInfo.medium },
+      { label: "Fiverr", href: contactInfo.fiverr },
+      { label: "Upwork", href: contactInfo.upwork },
     ],
   },
 ];

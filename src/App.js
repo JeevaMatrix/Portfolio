@@ -4,6 +4,7 @@ import Hero from "./components/Hero";
 import Services from "./components/Services";
 import Why from "./components/Why";
 import Work from "./components/Work";
+import Testimonials from "./components/Testimonials";
 import Process from "./components/Process";
 import CtaBand from "./components/CtaBand";
 import Engineering from "./components/Engineering";
@@ -22,6 +23,7 @@ export default function App() {
         <Services />
         <Why />
         <Work />
+        <Testimonials />
         <Process />
         <CtaBand />
         <Engineering />

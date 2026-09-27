@@ -82,21 +82,78 @@ export default function Work() {
                   </div>
 
                   <h3>{p.name}</h3>
-                  <p className="work-card__desc">{p.description}</p>
-                  <p className="work-card__built">
-                    <span>What we built —</span> {p.built}
-                  </p>
 
-                  {p.url && (
-                    <a
-                      href={p.url}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="btn btn-ghost work-card__cta"
-                    >
-                      Visit Website ↗
-                    </a>
+                  <div className="work-card__psr">
+                    {p.problem && (
+                      <div className="psr-item">
+                        <span className="psr-label">Problem:</span>
+                        <p className="psr-text">{p.problem}</p>
+                      </div>
+                    )}
+                    {p.solution && (
+                      <div className="psr-item">
+                        <span className="psr-label">Solution:</span>
+                        <p className="psr-text">{p.solution}</p>
+                      </div>
+                    )}
+                    {p.result && (
+                      <div className="psr-item">
+                        <span className="psr-label">Result:</span>
+                        <p className="psr-text">{p.result}</p>
+                      </div>
+                    )}
+                  </div>
+
+                  {p.hireLink && (
+                    <div className="work-card__hire-wrap">
+                      <a
+                        href={p.hireLink.url}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="work-card__hire-link"
+                      >
+                        {p.hireLink.text}
+                      </a>
+                    </div>
                   )}
+
+                  {p.tags && p.tags.length > 0 && (
+                    <div className="work-card__tags">
+                      {p.tags.map((tag) => (
+                        <span key={tag} className="work-card__tag">
+                          {tag}
+                        </span>
+                      ))}
+                    </div>
+                  )}
+
+                  <div className="work-card__actions">
+                    {p.url ? (
+                      <a
+                        href={p.url}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="btn btn-ghost work-card__action-btn"
+                      >
+                        Live Site ↗
+                      </a>
+                    ) : (
+                      <span className="work-card__action-badge">Private Build</span>
+                    )}
+
+                    {p.github ? (
+                      <a
+                        href={p.github}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="btn btn-ghost work-card__action-btn"
+                      >
+                        GitHub ↗
+                      </a>
+                    ) : (
+                      <span className="work-card__action-badge">Private Repo</span>
+                    )}
+                  </div>
                 </div>
               </article>
             );

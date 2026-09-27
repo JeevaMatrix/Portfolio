@@ -81,6 +81,31 @@ export default function Contact() {
               Message on WhatsApp ↗
             </a>
           </div>
+
+          <div className="contact__platforms">
+            <span className="contact__platforms-kicker">Work With Me</span>
+            <p className="contact__platforms-desc">
+              Prefer working through freelance marketplaces? You can also contract me directly on Fiverr or Upwork with milestone protection:
+            </p>
+            <div className="contact__platform-buttons">
+              <a
+                href={contactInfo.fiverr}
+                target="_blank"
+                rel="noreferrer"
+                className="btn btn-ghost contact__platform-btn"
+              >
+                View my Fiverr Gig ↗
+              </a>
+              <a
+                href={contactInfo.upwork}
+                target="_blank"
+                rel="noreferrer"
+                className="btn btn-ghost contact__platform-btn"
+              >
+                View my Upwork Profile ↗
+              </a>
+            </div>
+          </div>
         </div>
 
         <form className="contact__form" onSubmit={handleSubmit} noValidate>
