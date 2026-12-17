@@ -1,8 +1,16 @@
 {
   "rewrites": [
     {
-      "source": "/games/Black-wool/:path*",
-      "destination": "https://black-wool.vercel.app/:path*"
+      "source": "/games/black-wool",
+      "destination": "https://<your-game-subdomain>.vercel.app/index.html"
+    },
+    {
+      "source": "/games/black-wool/:path*",
+      "destination": "https://<your-game-subdomain>.vercel.app/:path*"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
     }
   ]
 }
