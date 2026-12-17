@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/projects/Black-wool/:path*",
+      "destination": "https://black-wool.vercel.app/:path*"
+    }
+  ]
+}
